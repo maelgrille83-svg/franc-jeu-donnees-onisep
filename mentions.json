@@ -1,0 +1,1220 @@
+[
+ {
+  "id": "licence:acoustique-et-vibrations",
+  "noms": [
+   "Acoustique et Vibrations",
+   "Acoustique et Vibrations"
+  ]
+ },
+ {
+  "id": "licence:administration-economique-et-sociale",
+  "noms": [
+   "Administration économique et sociale",
+   "Administration économique et sociale"
+  ]
+ },
+ {
+  "id": "licence:administration-et-echanges-internationaux",
+  "noms": [
+   "Administration et Echanges internationaux",
+   "Administration et Echanges internationaux"
+  ]
+ },
+ {
+  "id": "licence:administration-publique",
+  "noms": [
+   "Administration publique",
+   "Administration publique"
+  ]
+ },
+ {
+  "id": "licence:arts",
+  "noms": [
+   "Arts",
+   "Arts"
+  ]
+ },
+ {
+  "id": "licence:arts-du-spectacle",
+  "noms": [
+   "Arts du spectacle",
+   "Arts du spectacle"
+  ]
+ },
+ {
+  "id": "licence:arts-plastiques",
+  "noms": [
+   "Arts plastiques",
+   "Arts plastiques"
+  ]
+ },
+ {
+  "id": "licence:chimie",
+  "noms": [
+   "Chimie",
+   "Chimie"
+  ]
+ },
+ {
+  "id": "licence:chimie-sciences-de-la-vie",
+  "noms": [
+   "Chimie, Sciences de la vie",
+   "Chimie, Sciences de la vie"
+  ]
+ },
+ {
+  "id": "licence:cinema",
+  "noms": [
+   "Cinéma",
+   "Cinéma"
+  ]
+ },
+ {
+  "id": "licence:cinema-et-audiovisuel",
+  "noms": [
+   "Cinéma et Audiovisuel",
+   "Cinéma et Audiovisuel"
+  ]
+ },
+ {
+  "id": "licence:droit",
+  "noms": [
+   "Droit",
+   "Droit"
+  ]
+ },
+ {
+  "id": "licence:droit-francais-droit-etranger",
+  "noms": [
+   "Droit français - Droit étranger",
+   "Droit français - Droit étranger"
+  ]
+ },
+ {
+  "id": "licence:droit-economie",
+  "noms": [
+   "Droit, Economie",
+   "Droit, Economie"
+  ]
+ },
+ {
+  "id": "licence:droit-informatique",
+  "noms": [
+   "Droit, Informatique",
+   "Droit, Informatique"
+  ]
+ },
+ {
+  "id": "licence:droit-sciences-et-innovation",
+  "noms": [
+   "Droit, Sciences et Innovation",
+   "Droit, Sciences et Innovation"
+  ]
+ },
+ {
+  "id": "licence:economie",
+  "noms": [
+   "Economie",
+   "Economie"
+  ]
+ },
+ {
+  "id": "licence:economie-et-gestion",
+  "noms": [
+   "Economie et gestion",
+   "Economie et gestion"
+  ]
+ },
+ {
+  "id": "licence:economie-mathematiques",
+  "noms": [
+   "Economie, Mathématiques",
+   "Economie, Mathématiques"
+  ]
+ },
+ {
+  "id": "licence:economie-science-politique",
+  "noms": [
+   "Économie, Science politique",
+   "Économie, Science politique"
+  ]
+ },
+ {
+  "id": "licence:electronique-energie-electrique-automatique",
+  "noms": [
+   "Electronique, énergie électrique, automatique",
+   "Electronique, énergie électrique, automatique"
+  ]
+ },
+ {
+  "id": "licence:etudes-culturelles",
+  "noms": [
+   "Etudes culturelles",
+   "Etudes culturelles"
+  ]
+ },
+ {
+  "id": "licence:etudes-europeennes-et-internationales",
+  "noms": [
+   "Etudes européennes et internationales",
+   "Etudes européennes et internationales"
+  ]
+ },
+ {
+  "id": "licence:etudes-theatrales",
+  "noms": [
+   "Etudes théâtrales",
+   "Etudes théâtrales"
+  ]
+ },
+ {
+  "id": "licence:genie-civil",
+  "noms": [
+   "Génie civil",
+   "Génie civil"
+  ]
+ },
+ {
+  "id": "licence:genie-urbain",
+  "noms": [
+   "Génie urbain",
+   "Génie urbain"
+  ]
+ },
+ {
+  "id": "licence:geographie-et-amenagement",
+  "noms": [
+   "Géographie et aménagement",
+   "Géographie et aménagement"
+  ]
+ },
+ {
+  "id": "licence:gestion",
+  "noms": [
+   "Gestion",
+   "Gestion"
+  ]
+ },
+ {
+  "id": "licence:histoire",
+  "noms": [
+   "Histoire",
+   "Histoire"
+  ]
+ },
+ {
+  "id": "licence:histoire-allemand",
+  "noms": [
+   "Histoire / Allemand",
+   "Histoire / Allemand"
+  ]
+ },
+ {
+  "id": "licence:histoire-geographie",
+  "noms": [
+   "Histoire / Géographie",
+   "Histoire / Géographie"
+  ]
+ },
+ {
+  "id": "licence:histoire-de-l-art",
+  "noms": [
+   "Histoire de l'art",
+   "Histoire de l'art"
+  ]
+ },
+ {
+  "id": "licence:histoire-de-l-art-et-archeologie",
+  "noms": [
+   "Histoire de l'art et archéologie",
+   "Histoire de l'art et archéologie"
+  ]
+ },
+ {
+  "id": "licence:humanites",
+  "noms": [
+   "Humanités",
+   "Humanités"
+  ]
+ },
+ {
+  "id": "licence:information-et-communication",
+  "noms": [
+   "Information et communication",
+   "Information et communication"
+  ]
+ },
+ {
+  "id": "licence:informatique",
+  "noms": [
+   "Informatique",
+   "Informatique"
+  ]
+ },
+ {
+  "id": "licence:informatique-mathematiques",
+  "noms": [
+   "Informatique, Mathématiques",
+   "Informatique, Mathématiques"
+  ]
+ },
+ {
+  "id": "licence:informatique-sciences-de-la-vie",
+  "noms": [
+   "Informatique, Sciences de la vie",
+   "Informatique, Sciences de la vie"
+  ]
+ },
+ {
+  "id": "licence:langues-etrangeres-appliquees",
+  "noms": [
+   "Langues étrangères appliquées",
+   "Langues étrangères appliquées"
+  ]
+ },
+ {
+  "id": "licence:langues-enseignement-mediation-en-milieu-amazonien",
+  "noms": [
+   "Langues, enseignement, médiation en milieu amazonien",
+   "Langues, enseignement, médiation en milieu amazonien"
+  ]
+ },
+ {
+  "id": "licence:langues-litteratures-et-civilisations-etrangeres-et-regionales",
+  "noms": [
+   "Langues, littératures et civilisations étrangères et régionales",
+   "Langues, littératures et civilisations étrangères et régionales"
+  ]
+ },
+ {
+  "id": "licence:lettres",
+  "noms": [
+   "Lettres",
+   "Lettres"
+  ]
+ },
+ {
+  "id": "licence:lettres-histoire",
+  "noms": [
+   "Lettres / Histoire",
+   "Lettres / Histoire"
+  ]
+ },
+ {
+  "id": "licence:lettres-langues",
+  "noms": [
+   "Lettres, langues",
+   "Lettres, langues"
+  ]
+ },
+ {
+  "id": "licence:mathematiques",
+  "noms": [
+   "Mathématiques",
+   "Mathématiques"
+  ]
+ },
+ {
+  "id": "licence:mathematiques-et-informatique-appliquees-aux-sciences-humaines-et-sociales",
+  "noms": [
+   "Mathématiques et informatique appliquées aux sciences humaines et sociales",
+   "Mathématiques et informatique appliquées aux sciences humaines et sociales"
+  ]
+ },
+ {
+  "id": "licence:mathematiques-physique-et-sciences-pour-l-ingenieur",
+  "noms": [
+   "Mathématiques, Physique et Sciences pour l'Ingénieur",
+   "Mathématiques, Physique et Sciences pour l'Ingénieur"
+  ]
+ },
+ {
+  "id": "licence:mathematiques-physique-chimie-informatique",
+  "noms": [
+   "Mathématiques, physique, chimie, informatique",
+   "Mathématiques, physique, chimie, informatique"
+  ]
+ },
+ {
+  "id": "licence:mathematiques-sciences-de-la-vie",
+  "noms": [
+   "Mathématiques, Sciences de la vie",
+   "Mathématiques, Sciences de la vie"
+  ]
+ },
+ {
+  "id": "licence:mecanique",
+  "noms": [
+   "Mécanique",
+   "Mécanique"
+  ]
+ },
+ {
+  "id": "licence:musicologie",
+  "noms": [
+   "Musicologie",
+   "Musicologie"
+  ]
+ },
+ {
+  "id": "licence:philosophie",
+  "noms": [
+   "Philosophie",
+   "Philosophie"
+  ]
+ },
+ {
+  "id": "licence:physique",
+  "noms": [
+   "Physique",
+   "Physique"
+  ]
+ },
+ {
+  "id": "licence:physique-chimie",
+  "noms": [
+   "Physique, chimie",
+   "Physique, chimie"
+  ]
+ },
+ {
+  "id": "licence:pluridisciplinaire",
+  "noms": [
+   "Pluridisciplinaire",
+   "Pluridisciplinaire"
+  ]
+ },
+ {
+  "id": "licence:psychologie",
+  "noms": [
+   "Psychologie",
+   "Psychologie"
+  ]
+ },
+ {
+  "id": "licence:sante-et-societe",
+  "noms": [
+   "Santé et société",
+   "Santé et société"
+  ]
+ },
+ {
+  "id": "licence:science-politique",
+  "noms": [
+   "Science politique",
+   "Science politique"
+  ]
+ },
+ {
+  "id": "licence:sciences-biomedicales",
+  "noms": [
+   "Sciences biomédicales",
+   "Sciences biomédicales"
+  ]
+ },
+ {
+  "id": "licence:sciences-cognitives",
+  "noms": [
+   "Sciences cognitives",
+   "Sciences cognitives"
+  ]
+ },
+ {
+  "id": "licence:sciences-de-l-education-et-de-la-formation",
+  "noms": [
+   "Sciences de l'éducation et de la formation",
+   "Sciences de l'éducation et de la formation"
+  ]
+ },
+ {
+  "id": "licence:sciences-de-l-homme-anthropologie-ethnologie",
+  "noms": [
+   "Sciences de l'homme, anthropologie, ethnologie",
+   "Sciences de l'homme, anthropologie, ethnologie"
+  ]
+ },
+ {
+  "id": "licence:sciences-de-la-terre",
+  "noms": [
+   "Sciences de la Terre",
+   "Sciences de la Terre"
+  ]
+ },
+ {
+  "id": "licence:sciences-de-la-terre-et-environnement",
+  "noms": [
+   "Sciences de la Terre et environnement",
+   "Sciences de la Terre et environnement"
+  ]
+ },
+ {
+  "id": "licence:sciences-de-la-terre-et-sciences-physiques",
+  "noms": [
+   "Sciences de la Terre et Sciences Physiques",
+   "Sciences de la Terre et Sciences Physiques"
+  ]
+ },
+ {
+  "id": "licence:sciences-de-la-transition-ecologique-et-societale",
+  "noms": [
+   "Sciences de la transition écologique et sociétale",
+   "Sciences de la transition écologique et sociétale"
+  ]
+ },
+ {
+  "id": "licence:sciences-de-la-vie",
+  "noms": [
+   "Sciences de la vie",
+   "Sciences de la vie"
+  ]
+ },
+ {
+  "id": "licence:sciences-de-la-vie-et-de-la-terre",
+  "noms": [
+   "Sciences de la vie et de la Terre",
+   "Sciences de la vie et de la Terre"
+  ]
+ },
+ {
+  "id": "licence:sciences-de-la-vigne-et-du-vin",
+  "noms": [
+   "Sciences de la vigne et du vin",
+   "Sciences de la vigne et du vin"
+  ]
+ },
+ {
+  "id": "licence:sciences-des-systemes-communicants",
+  "noms": [
+   "Sciences des systèmes communicants",
+   "Sciences des systèmes communicants"
+  ]
+ },
+ {
+  "id": "licence:sciences-du-langage",
+  "noms": [
+   "Sciences du langage",
+   "Sciences du langage"
+  ]
+ },
+ {
+  "id": "licence:sciences-et-humanites",
+  "noms": [
+   "Sciences et Humanités",
+   "Sciences et Humanités"
+  ]
+ },
+ {
+  "id": "licence:sciences-et-societe",
+  "noms": [
+   "Sciences et société",
+   "Sciences et société"
+  ]
+ },
+ {
+  "id": "licence:sciences-et-techniques-des-activites-physiques-et-sportives",
+  "noms": [
+   "Sciences et techniques des activités physiques et sportives",
+   "Sciences et techniques des activités physiques et sportives"
+  ]
+ },
+ {
+  "id": "licence:sciences-et-technologies",
+  "noms": [
+   "Sciences et technologies",
+   "Sciences et technologies"
+  ]
+ },
+ {
+  "id": "licence:sciences-pour-l-ingenieur",
+  "noms": [
+   "Sciences pour l'ingénieur",
+   "Sciences pour l'ingénieur"
+  ]
+ },
+ {
+  "id": "licence:sciences-pour-la-sante",
+  "noms": [
+   "Sciences pour la santé",
+   "Sciences pour la santé"
+  ]
+ },
+ {
+  "id": "licence:sciences-sanitaires-et-sociales",
+  "noms": [
+   "Sciences sanitaires et sociales",
+   "Sciences sanitaires et sociales"
+  ]
+ },
+ {
+  "id": "licence:sciences-sociales",
+  "noms": [
+   "Sciences sociales",
+   "Sciences sociales"
+  ]
+ },
+ {
+  "id": "licence:sciences-enseignement-mediation",
+  "noms": [
+   "Sciences, Enseignement, Médiation",
+   "Sciences, Enseignement, Médiation"
+  ]
+ },
+ {
+  "id": "licence:sociologie",
+  "noms": [
+   "Sociologie",
+   "Sociologie"
+  ]
+ },
+ {
+  "id": "licence:staps-sciences-pour-l-ingenieur",
+  "noms": [
+   "STAPS, Sciences pour l'ingénieur",
+   "STAPS, Sciences pour l'ingénieur"
+  ]
+ },
+ {
+  "id": "licence:theologie",
+  "noms": [
+   "Théologie",
+   "Théologie"
+  ]
+ },
+ {
+  "id": "licence:theologie-catholique",
+  "noms": [
+   "Théologie Catholique",
+   "Théologie Catholique"
+  ]
+ },
+ {
+  "id": "licence:theologie-protestante",
+  "noms": [
+   "Théologie Protestante",
+   "Théologie Protestante"
+  ]
+ },
+ {
+  "id": "licence:tourisme",
+  "noms": [
+   "Tourisme",
+   "Tourisme"
+  ]
+ },
+ {
+  "id": "but:gea",
+  "noms": [
+   "Gestion des entreprises et des administrations",
+   "BUT GEA",
+   "Gestion des entreprises et des administrations"
+  ]
+ },
+ {
+  "id": "but:tc",
+  "noms": [
+   "Techniques de commercialisation",
+   "BUT TC",
+   "Techniques de commercialisation"
+  ]
+ },
+ {
+  "id": "but:gaco",
+  "noms": [
+   "Gestion administrative et commerciale des organisations",
+   "BUT GACO",
+   "Gestion administrative et commerciale des organisations"
+  ]
+ },
+ {
+  "id": "but:cj",
+  "noms": [
+   "Carrières juridiques",
+   "BUT CJ",
+   "Carrières juridiques"
+  ]
+ },
+ {
+  "id": "but:cs",
+  "noms": [
+   "Carrières sociales",
+   "BUT CS",
+   "Carrières sociales"
+  ]
+ },
+ {
+  "id": "but:chimie",
+  "noms": [
+   "Chimie",
+   "BUT Chimie",
+   "Chimie"
+  ]
+ },
+ {
+  "id": "but:gb",
+  "noms": [
+   "Génie biologique",
+   "BUT GB",
+   "Génie biologique"
+  ]
+ },
+ {
+  "id": "but:gcgp",
+  "noms": [
+   "Génie chimique, génie des procédés",
+   "BUT GCGP",
+   "Génie chimique génie des procédés"
+  ]
+ },
+ {
+  "id": "but:gccd",
+  "noms": [
+   "Génie civil - construction durable",
+   "BUT GCCD",
+   "Génie civil - Construction durable"
+  ]
+ },
+ {
+  "id": "but:geii",
+  "noms": [
+   "Génie électrique et informatique industrielle",
+   "BUT GEII",
+   "Génie électrique et informatique industrielle"
+  ]
+ },
+ {
+  "id": "but:gim",
+  "noms": [
+   "Génie industriel et maintenance",
+   "BUT GIM",
+   "Génie industriel et maintenance"
+  ]
+ },
+ {
+  "id": "but:gmp",
+  "noms": [
+   "Génie mécanique et productique",
+   "BUT GMP",
+   "Génie mécanique et productique"
+  ]
+ },
+ {
+  "id": "but:hse",
+  "noms": [
+   "Hygiène, sécurité, environnement",
+   "BUT HSE",
+   "Hygiène Sécurité Environnement"
+  ]
+ },
+ {
+  "id": "but:infocom",
+  "noms": [
+   "Information-communication",
+   "BUT Info-Com",
+   "Information communication"
+  ]
+ },
+ {
+  "id": "but:info",
+  "noms": [
+   "Informatique",
+   "BUT Informatique",
+   "Informatique"
+  ]
+ },
+ {
+  "id": "but:mlt",
+  "noms": [
+   "Management de la logistique et des transports",
+   "BUT MLT",
+   "Management de la Logistique et des Transports"
+  ]
+ },
+ {
+  "id": "but:mp",
+  "noms": [
+   "Mesures physiques",
+   "BUT MP",
+   "Mesures physiques"
+  ]
+ },
+ {
+  "id": "but:mt2e",
+  "noms": [
+   "Métiers de la transition et de l'efficacité énergétiques",
+   "BUT MT2E",
+   "Métiers de la Transition et de l'Efficacité Énergétiques"
+  ]
+ },
+ {
+  "id": "but:mmi",
+  "noms": [
+   "Métiers du multimédia et de l'internet",
+   "BUT MMI",
+   "Métiers du multimédia et de l'internet"
+  ]
+ },
+ {
+  "id": "but:pec",
+  "noms": [
+   "Packaging, emballage et conditionnement",
+   "BUT PEC",
+   "Packaging, emballage et conditionnement"
+  ]
+ },
+ {
+  "id": "but:qlio",
+  "noms": [
+   "Qualité, logistique industrielle et organisation",
+   "BUT QLIO",
+   "Qualité, logistique industrielle et organisation"
+  ]
+ },
+ {
+  "id": "but:rt",
+  "noms": [
+   "Réseaux et télécommunications",
+   "BUT R&T",
+   "Réseaux et télécommunications"
+  ]
+ },
+ {
+  "id": "but:sd",
+  "noms": [
+   "Science des données",
+   "BUT SD",
+   "Science des données"
+  ]
+ },
+ {
+  "id": "but:sgm",
+  "noms": [
+   "Science et génie des matériaux",
+   "BUT SGM",
+   "Science et génie des matériaux"
+  ]
+ },
+ {
+  "id": "bts:mco",
+  "noms": [
+   "Management commercial opérationnel",
+   "BTS MCO",
+   "Management Commercial Opérationnel"
+  ]
+ },
+ {
+  "id": "bts:cg",
+  "noms": [
+   "Comptabilité et gestion",
+   "BTS CG",
+   "Comptabilité et gestion"
+  ]
+ },
+ {
+  "id": "bts:gpme",
+  "noms": [
+   "Gestion de la PME",
+   "BTS GPME",
+   "Gestion de la PME"
+  ]
+ },
+ {
+  "id": "bts:ndrc",
+  "noms": [
+   "Négociation et digitalisation de la relation client",
+   "BTS NDRC",
+   "Négociation et digitalisation de la Relation Client"
+  ]
+ },
+ {
+  "id": "bts:sam",
+  "noms": [
+   "Support à l'action managériale",
+   "BTS SAM",
+   "Support à l'action managériale"
+  ]
+ },
+ {
+  "id": "bts:sio",
+  "noms": [
+   "Services informatiques aux organisations",
+   "BTS SIO",
+   "Services informatiques aux organisations"
+  ]
+ },
+ {
+  "id": "bts:ciel",
+  "noms": [
+   "Cybersécurité, informatique et réseaux, électronique",
+   "BTS CIEL",
+   "Cybersécurité, Informatique et réseaux, ELectronique"
+  ]
+ },
+ {
+  "id": "bts:electrotechnique",
+  "noms": [
+   "Électrotechnique",
+   "BTS Électrotechnique",
+   "Electrotechnique"
+  ]
+ },
+ {
+  "id": "bts:ci",
+  "noms": [
+   "Commerce international",
+   "BTS CI",
+   "Commerce International"
+  ]
+ },
+ {
+  "id": "bts:esf",
+  "noms": [
+   "Économie sociale familiale",
+   "BTS ESF",
+   "Economie sociale familiale"
+  ]
+ },
+ {
+  "id": "bts:sp3s",
+  "noms": [
+   "Services et prestations des secteurs sanitaire et social",
+   "BTS SP3S",
+   "Services et prestations des secteurs sanitaire et social"
+  ]
+ },
+ {
+  "id": "bts:tourisme",
+  "noms": [
+   "Tourisme",
+   "BTS Tourisme",
+   "Tourisme"
+  ]
+ },
+ {
+  "id": "bts:ccst",
+  "noms": [
+   "Conseil et commercialisation de solutions techniques",
+   "BTS CCST",
+   "Conseil et commercialisation de solutions techniques"
+  ]
+ },
+ {
+  "id": "bts:ms",
+  "noms": [
+   "Maintenance des systèmes",
+   "BTS MS",
+   "Maintenance des systèmes"
+  ]
+ },
+ {
+  "id": "bts:crsa",
+  "noms": [
+   "Conception et réalisation de systèmes automatiques",
+   "BTS CRSA",
+   "Conception et Réalisation de Systèmes Automatiques"
+  ]
+ },
+ {
+  "id": "bts:communication",
+  "noms": [
+   "Communication",
+   "BTS Communication",
+   "Communication"
+  ]
+ },
+ {
+  "id": "bts:cprp",
+  "noms": [
+   "Conception des processus de réalisation de produits",
+   "BTS CPRP",
+   "Conception des processus de réalisation de produits"
+  ]
+ },
+ {
+  "id": "bts:mhr",
+  "noms": [
+   "Management en hôtellerie-restauration",
+   "BTS MHR",
+   "Management en hôtellerie restauration"
+  ]
+ },
+ {
+  "id": "bts:cpi",
+  "noms": [
+   "Conception de produits industriels",
+   "BTS CPI",
+   "Conception de produits industriels"
+  ]
+ },
+ {
+  "id": "bts:pi",
+  "noms": [
+   "Professions immobilières",
+   "BTS PI",
+   "Professions immobilières"
+  ]
+ },
+ {
+  "id": "bts:banque",
+  "noms": [
+   "Banque",
+   "BTS Banque",
+   "Banque"
+  ]
+ },
+ {
+  "id": "bts:assurance",
+  "noms": [
+   "Assurance",
+   "BTS Assurance",
+   "Assurance"
+  ]
+ },
+ {
+  "id": "bts:gtla",
+  "noms": [
+   "Gestion des transports et logistique associée",
+   "BTS GTLA",
+   "Gestion des transports et logistique associée"
+  ]
+ },
+ {
+  "id": "bts:cjn",
+  "noms": [
+   "Collaborateur juriste notarial",
+   "BTS CJN",
+   "Collaborateur juriste notarial"
+  ]
+ },
+ {
+  "id": "bts:batiment",
+  "noms": [
+   "Bâtiment",
+   "BTS Bâtiment",
+   "Bâtiment"
+  ]
+ },
+ {
+  "id": "bts:mec",
+  "noms": [
+   "Management économique de la construction",
+   "BTS MEC",
+   "Management économique de la construction"
+  ]
+ },
+ {
+  "id": "bts:bioac",
+  "noms": [
+   "Bioanalyses en laboratoire de contrôle",
+   "BTS BioAC",
+   "Bioanalyses en laboratoire de contrôle"
+  ]
+ },
+ {
+  "id": "bts:dn",
+  "noms": [
+   "Diététique et nutrition",
+   "BTS Diététique et nutrition",
+   "Diététique et nutrition"
+  ]
+ },
+ {
+  "id": "bts:bm",
+  "noms": [
+   "Biologie médicale",
+   "BTS Biologie médicale",
+   "Biologie médicale"
+  ]
+ },
+ {
+  "id": "bts:coiffure",
+  "noms": [
+   "Métiers de la coiffure",
+   "BTS Métiers de la coiffure",
+   "Métiers de la coiffure"
+  ]
+ },
+ {
+  "id": "bts:acse",
+  "noms": [
+   "Analyse, conduite et stratégie de l’entreprise agricole",
+   "BTSA ACSE",
+   "Analyse, conduite et stratégie de l'entreprise agricole"
+  ]
+ },
+ {
+  "id": "bts:mecp",
+  "noms": [
+   "Métiers de l’esthétique-cosmétique-parfumerie",
+   "BTS MECP",
+   "Métiers de l'esthétique-cosmétique-parfumerie"
+  ]
+ },
+ {
+  "id": "bts:mv",
+  "noms": [
+   "Maintenance des véhicules",
+   "BTS MV",
+   "Maintenance des véhicules"
+  ]
+ },
+ {
+  "id": "bts:fed",
+  "noms": [
+   "Fluides, énergies, domotique",
+   "BTS FED",
+   "Fluide, énergie, domotique"
+  ]
+ },
+ {
+  "id": "bts:mel",
+  "noms": [
+   "Métiers de l’élevage : développement, production, conseil",
+   "BTSA Métiers de l’élevage",
+   "Métiers de l'élevage"
+  ]
+ },
+ {
+  "id": "bts:mos",
+  "noms": [
+   "Management opérationnel de la sécurité",
+   "BTS MOS",
+   "Management opérationnel de la sécurité"
+  ]
+ },
+ {
+  "id": "bts:ap",
+  "noms": [
+   "Aménagements paysagers",
+   "BTSA AP",
+   "Aménagements paysagers"
+  ]
+ },
+ {
+  "id": "bts:gpn",
+  "noms": [
+   "Gestion et protection de la nature",
+   "BTSA GPN",
+   "Gestion et protection de la nature"
+  ]
+ },
+ {
+  "id": "bts:dater",
+  "noms": [
+   "Développement et animation de projets territoriaux",
+   "BTSA Projets territoriaux",
+   "Développement et animation de projets territoriaux"
+  ]
+ },
+ {
+  "id": "bts:crci",
+  "noms": [
+   "Conception et réalisation en chaudronnerie industrielle",
+   "BTS CRCI",
+   "Conception et réalisation en chaudronnerie industrielle"
+  ]
+ },
+ {
+  "id": "bts:tp",
+  "noms": [
+   "Travaux publics",
+   "BTS TP",
+   "Travaux publics"
+  ]
+ },
+ {
+  "id": "bts:cira",
+  "noms": [
+   "Contrôle industriel et régulation automatique",
+   "BTS CIRA",
+   "Contrôle industriel et régulation automatique"
+  ]
+ },
+ {
+  "id": "bts:bioqualim",
+  "noms": [
+   "Qualité, alimentation, innovation et maîtrise sanitaire",
+   "BTSA BioQUALIM",
+   "QUalité, ALimentation, Innovation et Maîtrise Sanitaire"
+  ]
+ },
+ {
+  "id": "bts:opticien",
+  "noms": [
+   "Opticien-lunetier",
+   "BTS OL",
+   "Opticien-Lunetier"
+  ]
+ },
+ {
+  "id": "bts:anabiotec",
+  "noms": [
+   "Analyses biologiques, biotechnologiques, agricoles et environnementales",
+   "BTSA ANABIOTEC",
+   "Analyses biologiques, biotechnologiques, agricoles et environnementales"
+  ]
+ },
+ {
+  "id": "bts:mmv",
+  "noms": [
+   "Métiers de la mode - vêtements",
+   "BTS MMV",
+   "Métiers de la mode-vêtements"
+  ]
+ },
+ {
+  "id": "bts:ati",
+  "noms": [
+   "Assistance technique d’ingénieur",
+   "BTS ATI",
+   "Assistance technique d'ingénieur"
+  ]
+ },
+ {
+  "id": "bts:chimie",
+  "noms": [
+   "Métiers de la chimie",
+   "BTS Métiers de la chimie",
+   "Métiers de la chimie"
+  ]
+ },
+ {
+  "id": "bts:acd",
+  "noms": [
+   "Agronomie et cultures durables",
+   "BTSA ACD",
+   "Agronomie et cultures durables"
+  ]
+ },
+ {
+  "id": "bts:audiovisuel",
+  "noms": [
+   "Métiers de l’audiovisuel",
+   "BTS Audiovisuel",
+   "Métiers de l'audio-visuel"
+  ]
+ },
+ {
+  "id": "bts:gemeau",
+  "noms": [
+   "Gestion et maîtrise de l’eau",
+   "BTSA GEMEAU",
+   "Gestion et maitrise de l'eau"
+  ]
+ },
+ {
+  "id": "bts:gf",
+  "noms": [
+   "Gestion forestière",
+   "BTSA GF",
+   "Gestion forestière"
+  ]
+ },
+ {
+  "id": "bts:vo",
+  "noms": [
+   "Viticulture-œnologie",
+   "BTSA VO",
+   "Viticulture-Oenologie"
+  ]
+ }
+]

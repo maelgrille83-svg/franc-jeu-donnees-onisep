@@ -1,0 +1,743 @@
+{
+ "source": "onisep-formations",
+ "annee": 2026,
+ "licence": "ODbL 1.0 — base dérivée d’ONISEP Idéo-Formations initiales en France",
+ "domaines": {
+  "licence:administration-economique-et-sociale": [
+   "banque, assurances, immobilier/assurances",
+   "banque, assurances, immobilier/banque",
+   "gestion des entreprises, comptabilité/administration de l'entreprise",
+   "gestion des entreprises, comptabilité/ressources humaines",
+   "économie, droit, politique/droit (généralités)",
+   "économie, droit, politique/sciences économiques"
+  ],
+  "licence:administration-et-echanges-internationaux": [
+   "commerce, marketing, vente/commerce international"
+  ],
+  "licence:administration-publique": [
+   "économie, droit, politique/sciences politiques"
+  ],
+  "licence:arts": [
+   "arts, culture, artisanat/arts du spectacle",
+   "arts, culture, artisanat/arts plastiques"
+  ],
+  "licence:arts-du-spectacle": [
+   "arts, culture, artisanat/arts du spectacle"
+  ],
+  "licence:arts-plastiques": [
+   "arts, culture, artisanat/arts plastiques"
+  ],
+  "licence:chimie": [
+   "sciences/biologie",
+   "sciences/chimie"
+  ],
+  "licence:chimie-sciences-de-la-vie": [
+   "sciences/biologie",
+   "sciences/chimie"
+  ],
+  "licence:cinema": [
+   "information-communication, audiovisuel/audiovisuel"
+  ],
+  "licence:cinema-et-audiovisuel": [
+   "information-communication, audiovisuel/audiovisuel"
+  ],
+  "licence:droit": [
+   "économie, droit, politique/droit (généralités)"
+  ],
+  "licence:droit-economie": [
+   "économie, droit, politique/droit (généralités)",
+   "économie, droit, politique/sciences économiques"
+  ],
+  "licence:droit-informatique": [
+   "informatique, Internet/informatique (généralités)",
+   "économie, droit, politique/droit (généralités)"
+  ],
+  "licence:droit-sciences-et-innovation": [
+   "matières premières, fabrication, industries/fonction production (généralités)",
+   "économie, droit, politique/droit (généralités)"
+  ],
+  "licence:economie": [
+   "économie, droit, politique/sciences économiques"
+  ],
+  "licence:economie-et-gestion": [
+   "banque, assurances, immobilier/assurances",
+   "commerce, marketing, vente/marketing, vente",
+   "gestion des entreprises, comptabilité/administration de l'entreprise",
+   "gestion des entreprises, comptabilité/comptabilité",
+   "économie, droit, politique/sciences économiques"
+  ],
+  "licence:economie-mathematiques": [
+   "sciences/mathématiques",
+   "économie, droit, politique/sciences économiques"
+  ],
+  "licence:economie-science-politique": [
+   "économie, droit, politique/sciences politiques",
+   "économie, droit, politique/sciences économiques"
+  ],
+  "licence:electronique-energie-electrique-automatique": [
+   "environnement, énergies, propreté/énergies",
+   "mécanique/automatismes",
+   "électricité, électronique, robotique/électronique"
+  ],
+  "licence:etudes-culturelles": [
+   "arts, culture, artisanat/activités culturelles"
+  ],
+  "licence:etudes-europeennes-et-internationales": [
+   "lettres, langues, enseignement/langues"
+  ],
+  "licence:etudes-theatrales": [
+   "arts, culture, artisanat/arts du spectacle"
+  ],
+  "licence:genie-civil": [
+   "construction, architecture, travaux publics/génie civil"
+  ],
+  "licence:genie-urbain": [
+   "environnement, énergies, propreté/aménagement du territoire",
+   "environnement, énergies, propreté/urbanisme"
+  ],
+  "licence:geographie-et-amenagement": [
+   "environnement, énergies, propreté/aménagement du territoire",
+   "histoire-géographie, psychologie, sociologie/géographie"
+  ],
+  "licence:gestion": [
+   "banque, assurances, immobilier/assurances",
+   "banque, assurances, immobilier/finances",
+   "banque, assurances, immobilier/immobilier",
+   "commerce, marketing, vente/marketing, vente",
+   "gestion des entreprises, comptabilité/administration de l'entreprise",
+   "gestion des entreprises, comptabilité/comptabilité",
+   "gestion des entreprises, comptabilité/ressources humaines",
+   "logistique, transport/logistique"
+  ],
+  "licence:histoire": [
+   "histoire-géographie, psychologie, sociologie/histoire"
+  ],
+  "licence:histoire-allemand": [
+   "histoire-géographie, psychologie, sociologie/histoire",
+   "lettres, langues, enseignement/langues"
+  ],
+  "licence:histoire-geographie": [
+   "histoire-géographie, psychologie, sociologie/géographie",
+   "histoire-géographie, psychologie, sociologie/histoire"
+  ],
+  "licence:histoire-de-l-art": [
+   "arts, culture, artisanat/histoire de l'art",
+   "histoire-géographie, psychologie, sociologie/histoire"
+  ],
+  "licence:histoire-de-l-art-et-archeologie": [
+   "arts, culture, artisanat/histoire de l'art",
+   "histoire-géographie, psychologie, sociologie/histoire"
+  ],
+  "licence:humanites": [
+   "histoire-géographie, psychologie, sociologie/philosophie",
+   "histoire-géographie, psychologie, sociologie/sciences sociales",
+   "lettres, langues, enseignement/lettres, linguistique"
+  ],
+  "licence:informatique": [
+   "informatique, Internet/informatique (généralités)"
+  ],
+  "licence:informatique-mathematiques": [
+   "informatique, Internet/informatique (généralités)",
+   "sciences/mathématiques"
+  ],
+  "licence:informatique-sciences-de-la-vie": [
+   "informatique, Internet/informatique (généralités)",
+   "sciences/biologie"
+  ],
+  "licence:langues-etrangeres-appliquees": [
+   "lettres, langues, enseignement/langues"
+  ],
+  "licence:langues-enseignement-mediation-en-milieu-amazonien": [
+   "arts, culture, artisanat/activités culturelles",
+   "lettres, langues, enseignement/enseignement",
+   "lettres, langues, enseignement/langues"
+  ],
+  "licence:langues-litteratures-et-civilisations-etrangeres-et-regionales": [
+   "lettres, langues, enseignement/langues",
+   "lettres, langues, enseignement/lettres, linguistique"
+  ],
+  "licence:lettres": [
+   "lettres, langues, enseignement/lettres, linguistique"
+  ],
+  "licence:lettres-histoire": [
+   "histoire-géographie, psychologie, sociologie/histoire",
+   "lettres, langues, enseignement/lettres, linguistique"
+  ],
+  "licence:lettres-langues": [
+   "lettres, langues, enseignement/langues",
+   "lettres, langues, enseignement/lettres, linguistique"
+  ],
+  "licence:mathematiques": [
+   "sciences/mathématiques"
+  ],
+  "licence:mathematiques-et-informatique-appliquees-aux-sciences-humaines-et-sociales": [
+   "gestion des entreprises, comptabilité/administration de l'entreprise",
+   "histoire-géographie, psychologie, sociologie/sciences humaines et sociales (généralités)",
+   "informatique, Internet/informatique (généralités)",
+   "sciences/mathématiques",
+   "économie, droit, politique/sciences économiques"
+  ],
+  "licence:mathematiques-physique-chimie-informatique": [
+   "informatique, Internet/informatique (généralités)",
+   "sciences/chimie",
+   "sciences/mathématiques",
+   "sciences/physique"
+  ],
+  "licence:mathematiques-sciences-de-la-vie": [
+   "sciences/biologie",
+   "sciences/mathématiques"
+  ],
+  "licence:mecanique": [
+   "mécanique/mécanique (généralités)",
+   "sciences/physique"
+  ],
+  "licence:musicologie": [
+   "arts, culture, artisanat/arts du spectacle"
+  ],
+  "licence:philosophie": [
+   "histoire-géographie, psychologie, sociologie/philosophie"
+  ],
+  "licence:physique": [
+   "sciences/chimie",
+   "sciences/physique"
+  ],
+  "licence:physique-chimie": [
+   "sciences/chimie"
+  ],
+  "licence:pluridisciplinaire": [
+   "histoire-géographie, psychologie, sociologie/sciences humaines et sociales (généralités)",
+   "lettres, langues, enseignement/lettres, linguistique",
+   "sciences/biologie",
+   "sciences/mathématiques",
+   "sciences/physique",
+   "sciences/sciences de l'univers",
+   "sciences/sciences de la Terre",
+   "économie, droit, politique/droit (généralités)",
+   "économie, droit, politique/sciences politiques",
+   "économie, droit, politique/sciences économiques"
+  ],
+  "licence:psychologie": [
+   "histoire-géographie, psychologie, sociologie/psychologie"
+  ],
+  "licence:sante-et-societe": [
+   "histoire-géographie, psychologie, sociologie/sciences humaines et sociales (généralités)",
+   "santé, social, sport/santé (généralités)"
+  ],
+  "licence:science-politique": [
+   "économie, droit, politique/sciences politiques"
+  ],
+  "licence:sciences-biomedicales": [
+   "santé, social, sport/santé (généralités)"
+  ],
+  "licence:sciences-cognitives": [
+   "histoire-géographie, psychologie, sociologie/psychologie"
+  ],
+  "licence:sciences-de-l-education-et-de-la-formation": [
+   "lettres, langues, enseignement/enseignement"
+  ],
+  "licence:sciences-de-l-homme-anthropologie-ethnologie": [
+   "histoire-géographie, psychologie, sociologie/sciences sociales"
+  ],
+  "licence:sciences-de-la-terre": [
+   "environnement, énergies, propreté/environnement (généralités)",
+   "sciences/sciences de la Terre"
+  ],
+  "licence:sciences-de-la-terre-et-sciences-physiques": [
+   "sciences/physique",
+   "sciences/sciences de la Terre"
+  ],
+  "licence:sciences-de-la-transition-ecologique-et-societale": [
+   "environnement, énergies, propreté/aménagement du territoire",
+   "environnement, énergies, propreté/environnement (généralités)",
+   "sciences/sciences de la Terre"
+  ],
+  "licence:sciences-de-la-vie": [
+   "environnement, énergies, propreté/environnement (généralités)",
+   "sciences/biologie",
+   "sciences/sciences de la Terre"
+  ],
+  "licence:sciences-de-la-vie-et-de-la-terre": [
+   "environnement, énergies, propreté/environnement (généralités)",
+   "sciences/biologie",
+   "sciences/sciences de la Terre"
+  ],
+  "licence:sciences-de-la-vigne-et-du-vin": [
+   "agriculture, animaux/cultures",
+   "matières premières, fabrication, industries/agroalimentaire"
+  ],
+  "licence:sciences-des-systemes-communicants": [
+   "électricité, électronique, robotique/électronique"
+  ],
+  "licence:sciences-du-langage": [
+   "lettres, langues, enseignement/lettres, linguistique"
+  ],
+  "licence:sciences-et-humanites": [
+   "histoire-géographie, psychologie, sociologie/histoire",
+   "sciences/biologie",
+   "sciences/chimie",
+   "sciences/mathématiques",
+   "sciences/physique",
+   "sciences/sciences de l'univers",
+   "sciences/sciences de la Terre"
+  ],
+  "licence:sciences-et-societe": [
+   "sciences/chimie",
+   "sciences/mathématiques",
+   "sciences/physique",
+   "sciences/sciences de la Terre",
+   "économie, droit, politique/sciences économiques"
+  ],
+  "licence:sciences-et-techniques-des-activites-physiques-et-sportives": [
+   "santé, social, sport/sport",
+   "sciences/biologie"
+  ],
+  "licence:sciences-et-technologies": [
+   "informatique, Internet/informatique (généralités)",
+   "lettres, langues, enseignement/enseignement",
+   "mécanique/mécanique (généralités)",
+   "sciences/biologie",
+   "sciences/mathématiques",
+   "sciences/physique",
+   "électricité, électronique, robotique/électronique"
+  ],
+  "licence:sciences-pour-l-ingenieur": [
+   "construction, architecture, travaux publics/génie civil",
+   "informatique, Internet/informatique (généralités)",
+   "matières premières, fabrication, industries/génie industriel",
+   "matières premières, fabrication, industries/maintenance, qualité",
+   "mécanique/mécanique (généralités)",
+   "sciences/physique",
+   "électricité, électronique, robotique/électronique",
+   "électricité, électronique, robotique/électrotechnique"
+  ],
+  "licence:sciences-pour-la-sante": [
+   "santé, social, sport/santé (généralités)"
+  ],
+  "licence:sciences-sanitaires-et-sociales": [
+   "santé, social, sport/santé (généralités)",
+   "santé, social, sport/travail social"
+  ],
+  "licence:sciences-sociales": [
+   "gestion des entreprises, comptabilité/administration de l'entreprise",
+   "histoire-géographie, psychologie, sociologie/sciences sociales",
+   "santé, social, sport/travail social",
+   "économie, droit, politique/sciences économiques"
+  ],
+  "licence:sciences-enseignement-mediation": [
+   "lettres, langues, enseignement/enseignement"
+  ],
+  "licence:sociologie": [
+   "histoire-géographie, psychologie, sociologie/sciences sociales",
+   "économie, droit, politique/sciences politiques"
+  ],
+  "licence:theologie": [
+   "histoire-géographie, psychologie, sociologie/philosophie"
+  ],
+  "licence:theologie-catholique": [
+   "histoire-géographie, psychologie, sociologie/philosophie"
+  ],
+  "licence:theologie-protestante": [
+   "histoire-géographie, psychologie, sociologie/philosophie"
+  ],
+  "licence:tourisme": [
+   "hôtellerie-restauration, tourisme/tourisme"
+  ],
+  "but:gea": [
+   "banque, assurances, immobilier/finances",
+   "gestion des entreprises, comptabilité/administration de l'entreprise",
+   "gestion des entreprises, comptabilité/comptabilité",
+   "gestion des entreprises, comptabilité/ressources humaines"
+  ],
+  "but:tc": [
+   "banque, assurances, immobilier/immobilier",
+   "commerce, marketing, vente/commerce international",
+   "commerce, marketing, vente/grande distribution et petits commerces",
+   "commerce, marketing, vente/marketing, vente"
+  ],
+  "but:gaco": [
+   "commerce, marketing, vente/marketing, vente",
+   "gestion des entreprises, comptabilité/administration de l'entreprise",
+   "gestion des entreprises, comptabilité/ressources humaines"
+  ],
+  "but:cj": [
+   "économie, droit, politique/droit (généralités)"
+  ],
+  "but:cs": [
+   "santé, social, sport/travail social"
+  ],
+  "but:chimie": [
+   "matières premières, fabrication, industries/méthodes industrialisation",
+   "sciences/chimie"
+  ],
+  "but:gb": [
+   "sciences/biologie"
+  ],
+  "but:gcgp": [
+   "matières premières, fabrication, industries/méthodes industrialisation",
+   "sciences/biologie",
+   "sciences/chimie"
+  ],
+  "but:gccd": [
+   "construction, architecture, travaux publics/bureau d'études BTP",
+   "construction, architecture, travaux publics/génie civil",
+   "construction, architecture, travaux publics/génie civil, construction (généralités)",
+   "construction, architecture, travaux publics/travaux publics"
+  ],
+  "but:geii": [
+   "environnement, énergies, propreté/énergies",
+   "informatique, Internet/informatique industrielle et technologique",
+   "informatique, Internet/systèmes et réseaux",
+   "mécanique/automatismes",
+   "électricité, électronique, robotique/électronique",
+   "électricité, électronique, robotique/électrotechnique"
+  ],
+  "but:gim": [
+   "environnement, énergies, propreté/énergies",
+   "informatique, Internet/informatique industrielle et technologique",
+   "matières premières, fabrication, industries/fonction production (généralités)",
+   "matières premières, fabrication, industries/génie industriel",
+   "matières premières, fabrication, industries/maintenance, qualité",
+   "mécanique/automatismes",
+   "mécanique/mécanique (généralités)"
+  ],
+  "but:gmp": [
+   "informatique, Internet/informatique industrielle et technologique",
+   "matières premières, fabrication, industries/fabrication, productique",
+   "matières premières, fabrication, industries/génie industriel",
+   "matières premières, fabrication, industries/méthodes industrialisation",
+   "mécanique/automatismes",
+   "mécanique/mécanique (généralités)"
+  ],
+  "but:hse": [
+   "armée, sécurité/sécurité, prévention",
+   "environnement, énergies, propreté/déchets, pollutions et risques",
+   "environnement, énergies, propreté/propreté",
+   "matières premières, fabrication, industries/méthodes industrialisation",
+   "sciences/chimie"
+  ],
+  "but:infocom": [
+   "information-communication, audiovisuel/journalisme, édition, publicité"
+  ],
+  "but:info": [
+   "information-communication, audiovisuel/multimédia",
+   "informatique, Internet/bases de données",
+   "informatique, Internet/développement, programmation, logiciel",
+   "informatique, Internet/informatique (généralités)",
+   "informatique, Internet/informatique industrielle et technologique",
+   "informatique, Internet/systèmes et réseaux",
+   "matières premières, fabrication, industries/maintenance, qualité"
+  ],
+  "but:mlt": [
+   "logistique, transport/logistique",
+   "logistique, transport/transport"
+  ],
+  "but:mp": [
+   "armée, sécurité/sécurité, prévention",
+   "environnement, énergies, propreté/déchets, pollutions et risques",
+   "environnement, énergies, propreté/environnement (généralités)",
+   "environnement, énergies, propreté/énergies",
+   "matières premières, fabrication, industries/maintenance, qualité",
+   "matières premières, fabrication, industries/matériaux",
+   "mécanique/automatismes",
+   "sciences/chimie",
+   "sciences/physique",
+   "électricité, électronique, robotique/électronique"
+  ],
+  "but:mt2e": [
+   "construction, architecture, travaux publics/génie civil, construction (généralités)",
+   "construction, architecture, travaux publics/équipement technique",
+   "environnement, énergies, propreté/énergies",
+   "sciences/physique"
+  ],
+  "but:mmi": [
+   "arts, culture, artisanat/arts graphiques",
+   "information-communication, audiovisuel/journalisme, édition, publicité",
+   "information-communication, audiovisuel/multimédia"
+  ],
+  "but:pec": [
+   "logistique, transport/logistique",
+   "matières premières, fabrication, industries/fonction production (généralités)",
+   "matières premières, fabrication, industries/maintenance, qualité",
+   "matières premières, fabrication, industries/méthodes industrialisation",
+   "matières premières, fabrication, industries/papier, carton",
+   "matières premières, fabrication, industries/plasturgie",
+   "matières premières, fabrication, industries/verre"
+  ],
+  "but:qlio": [
+   "logistique, transport/logistique",
+   "matières premières, fabrication, industries/fabrication, productique",
+   "matières premières, fabrication, industries/génie industriel",
+   "matières premières, fabrication, industries/maintenance, qualité",
+   "matières premières, fabrication, industries/méthodes industrialisation",
+   "mécanique/automatismes",
+   "sciences/physique"
+  ],
+  "but:rt": [
+   "information-communication, audiovisuel/multimédia",
+   "informatique, Internet/systèmes et réseaux",
+   "électricité, électronique, robotique/télécommunications"
+  ],
+  "but:sd": [
+   "informatique, Internet/bases de données",
+   "informatique, Internet/informatique (généralités)",
+   "informatique, Internet/informatique de gestion",
+   "sciences/mathématiques"
+  ],
+  "but:sgm": [
+   "matières premières, fabrication, industries/matériaux",
+   "matières premières, fabrication, industries/méthodes industrialisation",
+   "matières premières, fabrication, industries/études et développement",
+   "sciences/physique"
+  ],
+  "bts:mco": [
+   "commerce, marketing, vente/grande distribution et petits commerces",
+   "commerce, marketing, vente/marketing, vente",
+   "gestion des entreprises, comptabilité/administration de l'entreprise"
+  ],
+  "bts:cg": [
+   "gestion des entreprises, comptabilité/administration de l'entreprise",
+   "gestion des entreprises, comptabilité/comptabilité"
+  ],
+  "bts:gpme": [
+   "gestion des entreprises, comptabilité/administration de l'entreprise",
+   "gestion des entreprises, comptabilité/comptabilité",
+   "gestion des entreprises, comptabilité/secrétariat"
+  ],
+  "bts:ndrc": [
+   "commerce, marketing, vente/marketing, vente"
+  ],
+  "bts:sam": [
+   "gestion des entreprises, comptabilité/secrétariat"
+  ],
+  "bts:sio": [
+   "information-communication, audiovisuel/multimédia",
+   "informatique, Internet/développement, programmation, logiciel",
+   "informatique, Internet/informatique (généralités)",
+   "informatique, Internet/informatique de gestion",
+   "informatique, Internet/systèmes et réseaux",
+   "matières premières, fabrication, industries/maintenance, qualité",
+   "électricité, électronique, robotique/télécommunications"
+  ],
+  "bts:ciel": [
+   "informatique, Internet/bases de données",
+   "informatique, Internet/développement, programmation, logiciel",
+   "informatique, Internet/informatique (généralités)",
+   "informatique, Internet/informatique industrielle et technologique",
+   "informatique, Internet/informatique pour la recherche",
+   "informatique, Internet/systèmes et réseaux",
+   "matières premières, fabrication, industries/maintenance, qualité",
+   "matières premières, fabrication, industries/études et développement",
+   "mécanique/automatismes",
+   "électricité, électronique, robotique/télécommunications",
+   "électricité, électronique, robotique/électronique"
+  ],
+  "bts:electrotechnique": [
+   "construction, architecture, travaux publics/équipement technique",
+   "environnement, énergies, propreté/énergies",
+   "mécanique/automatismes",
+   "électricité, électronique, robotique/électrotechnique"
+  ],
+  "bts:ci": [
+   "commerce, marketing, vente/achat, approvisionnement",
+   "commerce, marketing, vente/commerce international",
+   "commerce, marketing, vente/marketing, vente",
+   "logistique, transport/logistique",
+   "logistique, transport/transport"
+  ],
+  "bts:sp3s": [
+   "santé, social, sport/santé (généralités)",
+   "santé, social, sport/travail social"
+  ],
+  "bts:tourisme": [
+   "hôtellerie-restauration, tourisme/tourisme"
+  ],
+  "bts:ccst": [
+   "commerce, marketing, vente/marketing, vente"
+  ],
+  "bts:ms": [
+   "environnement, énergies, propreté/énergies",
+   "matières premières, fabrication, industries/maintenance, qualité",
+   "matières premières, fabrication, industries/méthodes industrialisation",
+   "mécanique/automatismes",
+   "mécanique/mécanique (généralités)",
+   "sciences/physique",
+   "électricité, électronique, robotique/électronique",
+   "électricité, électronique, robotique/électrotechnique"
+  ],
+  "bts:crsa": [
+   "matières premières, fabrication, industries/génie industriel",
+   "mécanique/automatismes",
+   "mécanique/mécanique (généralités)",
+   "électricité, électronique, robotique/électronique"
+  ],
+  "bts:communication": [
+   "information-communication, audiovisuel/communication",
+   "information-communication, audiovisuel/journalisme, édition, publicité"
+  ],
+  "bts:cprp": [
+   "matières premières, fabrication, industries/fonction production (généralités)",
+   "matières premières, fabrication, industries/méthodes industrialisation",
+   "matières premières, fabrication, industries/études et développement",
+   "mécanique/mécanique (généralités)"
+  ],
+  "bts:mhr": [
+   "hôtellerie-restauration, tourisme/hôtellerie",
+   "hôtellerie-restauration, tourisme/restauration"
+  ],
+  "bts:pi": [
+   "banque, assurances, immobilier/immobilier",
+   "commerce, marketing, vente/marketing, vente",
+   "économie, droit, politique/droit privé"
+  ],
+  "bts:banque": [
+   "banque, assurances, immobilier/assurances",
+   "banque, assurances, immobilier/banque",
+   "banque, assurances, immobilier/finances",
+   "commerce, marketing, vente/marketing, vente"
+  ],
+  "bts:assurance": [
+   "banque, assurances, immobilier/assurances",
+   "économie, droit, politique/droit privé"
+  ],
+  "bts:gtla": [
+   "logistique, transport/logistique",
+   "logistique, transport/transport"
+  ],
+  "bts:cjn": [
+   "économie, droit, politique/droit privé"
+  ],
+  "bts:batiment": [
+   "construction, architecture, travaux publics/bureau d'études BTP",
+   "construction, architecture, travaux publics/génie civil, construction (généralités)"
+  ],
+  "bts:mec": [
+   "construction, architecture, travaux publics/bureau d'études BTP",
+   "construction, architecture, travaux publics/génie civil, construction (généralités)"
+  ],
+  "bts:bioac": [
+   "environnement, énergies, propreté/environnement (généralités)",
+   "matières premières, fabrication, industries/agroalimentaire",
+   "sciences/biologie"
+  ],
+  "bts:dn": [
+   "matières premières, fabrication, industries/agroalimentaire",
+   "santé, social, sport/paramédical"
+  ],
+  "bts:bm": [
+   "santé, social, sport/paramédical",
+   "sciences/biologie"
+  ],
+  "bts:coiffure": [
+   "commerce, marketing, vente/grande distribution et petits commerces",
+   "commerce, marketing, vente/marketing, vente",
+   "gestion des entreprises, comptabilité/administration de l'entreprise",
+   "gestion des entreprises, comptabilité/ressources humaines",
+   "santé, social, sport/esthétique",
+   "sciences/chimie"
+  ],
+  "bts:acse": [
+   "agriculture, animaux/agriculture (généralités)",
+   "agriculture, animaux/cultures",
+   "agriculture, animaux/développement agricole",
+   "agriculture, animaux/élevage, aquaculture",
+   "gestion des entreprises, comptabilité/administration de l'entreprise",
+   "gestion des entreprises, comptabilité/comptabilité"
+  ],
+  "bts:mv": [
+   "matières premières, fabrication, industries/maintenance, qualité",
+   "mécanique/automobile",
+   "mécanique/mécanique (généralités)"
+  ],
+  "bts:fed": [
+   "construction, architecture, travaux publics/équipement technique",
+   "environnement, énergies, propreté/énergies",
+   "électricité, électronique, robotique/électrotechnique"
+  ],
+  "bts:mel": [
+   "agriculture, animaux/agriculture (généralités)",
+   "agriculture, animaux/élevage, aquaculture"
+  ],
+  "bts:mos": [
+   "armée, sécurité/sécurité, prévention"
+  ],
+  "bts:ap": [
+   "environnement, énergies, propreté/aménagement paysager"
+  ],
+  "bts:gpn": [
+   "agriculture, animaux/agriculture (généralités)",
+   "environnement, énergies, propreté/déchets, pollutions et risques",
+   "environnement, énergies, propreté/environnement (généralités)",
+   "environnement, énergies, propreté/gestion de l'eau",
+   "environnement, énergies, propreté/protection des espaces naturels",
+   "hôtellerie-restauration, tourisme/tourisme"
+  ],
+  "bts:dater": [
+   "environnement, énergies, propreté/aménagement du territoire",
+   "environnement, énergies, propreté/environnement (généralités)",
+   "hôtellerie-restauration, tourisme/tourisme",
+   "santé, social, sport/travail social"
+  ],
+  "bts:crci": [
+   "matières premières, fabrication, industries/métallurgie, sidérurgie",
+   "mécanique/travail des métaux"
+  ],
+  "bts:tp": [
+   "construction, architecture, travaux publics/génie civil, construction (généralités)",
+   "construction, architecture, travaux publics/travaux publics"
+  ],
+  "bts:cira": [
+   "matières premières, fabrication, industries/fabrication, productique",
+   "matières premières, fabrication, industries/génie industriel",
+   "mécanique/automatismes",
+   "sciences/chimie",
+   "sciences/physique",
+   "électricité, électronique, robotique/électronique",
+   "électricité, électronique, robotique/électrotechnique"
+  ],
+  "bts:bioqualim": [
+   "matières premières, fabrication, industries/agroalimentaire"
+  ],
+  "bts:opticien": [
+   "commerce, marketing, vente/grande distribution et petits commerces",
+   "santé, social, sport/paramédical"
+  ],
+  "bts:anabiotec": [
+   "agriculture, animaux/agriculture (généralités)",
+   "matières premières, fabrication, industries/agroalimentaire",
+   "sciences/biologie"
+  ],
+  "bts:mmv": [
+   "matières premières, fabrication, industries/textile, habillement"
+  ],
+  "bts:ati": [
+   "matières premières, fabrication, industries/fabrication, productique",
+   "matières premières, fabrication, industries/fonction production (généralités)",
+   "matières premières, fabrication, industries/génie industriel"
+  ],
+  "bts:chimie": [
+   "environnement, énergies, propreté/environnement (généralités)",
+   "sciences/chimie"
+  ],
+  "bts:acd": [
+   "agriculture, animaux/agriculture (généralités)",
+   "agriculture, animaux/cultures"
+  ],
+  "bts:audiovisuel": [
+   "information-communication, audiovisuel/audiovisuel"
+  ],
+  "bts:gemeau": [
+   "agriculture, animaux/agriculture (généralités)",
+   "environnement, énergies, propreté/environnement (généralités)",
+   "environnement, énergies, propreté/gestion de l'eau"
+  ],
+  "bts:gf": [
+   "agriculture, animaux/forêt",
+   "environnement, énergies, propreté/environnement (généralités)",
+   "sciences/biologie"
+  ],
+  "bts:vo": [
+   "agriculture, animaux/cultures",
+   "matières premières, fabrication, industries/agroalimentaire"
+  ]
+ }
+}
